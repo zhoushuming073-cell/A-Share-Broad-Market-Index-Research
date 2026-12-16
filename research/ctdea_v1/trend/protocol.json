@@ -1,0 +1,54 @@
+{
+  "version": "ctdea-v1.index.1",
+  "freeze_date_utc": "2026-12-16",
+  "base_commit": "fc4e7da9a46458eb9803560357e80d8bfbcf8791",
+  "purpose": "Decision record before computing new index statistics, not an external preregistration. All historical price paths were studied in the parent repo; no pristine holdout, no performance recommendation.",
+  "claim_level": "D: descriptive multiscale covariance shape; conditional model implications, not causal convergence, a new rank test or a trading claim.",
+  "question": "Do broad nominal A-share indices resemble a single direction more, and move closer to equal loading, when centered log increments aggregate from one to 21 sessions? Are stronger permanent-trend or spread interpretations justified?",
+  "hypotheses": [
+    "Monthly residual shares relative to daily are both negative, narrowly suggesting stronger concentration and lower equal-direction dispersion.",
+    "Null for each contrast: no difference; iid multivariate increments can be arbitrarily highly correlated with permanently nonzero residual shares.",
+    "Rivals: unequal loadings, multiple weak permanent trends, transitory persistence, structural breaks, overlap/composition, nominal drift."
+  ],
+  "indices": [
+    "399311",
+    "000903",
+    "000132",
+    "000300",
+    "000001",
+    "000985",
+    "000905",
+    "399006",
+    "000688"
+  ],
+  "data": {
+    "source": "data/raw_index/*_index_*.csv in the pinned parent commit; historical nominal price closes. No forward fill, trim or stale-price correction. Stop on missing matched dates, nonpositive/invalid values or conflicting duplicates; record any repair separately.",
+    "primary": [
+      "2020-07-23",
+      "2026-11-17"
+    ],
+    "long": [
+      "2015-01-05",
+      "2026-11-17"
+    ],
+    "availability": "Retrospective vendor snapshot, no real-time vintage guarantee. Start STAR 50 on official launch only. Longer panel excludes 000688."
+  },
+  "estimand": "C(h)=Cov(x[t]-x[t-h])/h, x=log nominal levels, p series; Psi(h)=1-lambda_max(C)/trace(C), Q(h)=1-sum(C)/(p trace(C)). Paired changes Delta=measure(21)-measure(1) on identical endpoints t>=21. Lower Psi: stronger concentration; lower Q: less variation outside equal direction relative to total. Inspect absolute orthogonal energy; neither implies stationarity.",
+  "primary_specification": "Overlapping log increments, common nine-index panel; denominator n, demean each column by horizon. No annualization. No selection of sign, regime, best horizon, winner or benchmark.",
+  "inference": "Joint circular moving block bootstrap of already-formed paired endpoint vectors (daily and 21-session increments), block 63, 1999 resamples; recompute means/eigenvalues for every draw. 95% simultaneous exploratory intervals using empirical higher 0.95 quantile of the maximum absolute centered two-estimate deviation, in raw share units. Sensitivity blocks 42 and 126. Not rank tests. No claims if unstable, weak separation or poor calibration.",
+  "multiplicity": "Only paired nine-index monthly-minus-daily family, adjusted jointly by max error. All other horizons, ranks, splits, panels, simulations and falsifiers diagnostic; no significance shopping.",
+  "falsification": [
+    "Compare centered covariance spectra, equal-loading gap and raw orthogonal energy for 1,5,21,63,126,252 horizons, all possible endpoints. Include signed eigenvalues of flat-top 2*C(2h)-C(h) at 1,5,21,63,126 without PSD repair.",
+    "Repeat on calendar halves split 2024-01-01, longer eight-index panel and longer CSI300/500 pair (less direct overlap by design); include each leave-one-index-out paired difference.",
+    "Competing diagnostics: Johansen trace sequential rank, deterministic order -1/0/1 and lags in differences 1/5/10, plus ADF + KPSS on unit log spreads versus CSI300 (constant and trend; fixed 10 lags). Record full outcomes, no selection, no acceptance of nulls.",
+    "Null preserving datewise cross-section and volatility magnitudes: multiply each centered daily vector by one iid random sign; 999 draws, compare paired differences as descriptive reference under sign symmetry.",
+    "Monte Carlo: equal vs unequal single random walk plus transitory deviations, correlated random walks, near-unit residual, break, weak permanent trend; rejection/coverage stress using paired bands, no uniform guarantee. Simulate independent and overlapping proxies; independent reviewer checks phase and indistinguishability."
+  ],
+  "replication": "Reviewer compares archived close panel and code; same history not independent. For external confirmation later require predefined untouched time/total-return series and point-in-time membership, with checked vintages. Fund pilot handled separately.",
+  "predefined_seeds": {
+    "paired": 121601,
+    "null": 121602,
+    "mc": 121603
+  },
+  "decision": "Require both upper band edges below zero at all three lengths before even provisional monthly compression language. Positive lower edges count against directional claim. Otherwise indeterminate. No statement on unique trend number from these contrasts. Mechanisms unresolved unless separately identified."
+}
