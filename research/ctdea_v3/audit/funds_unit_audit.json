@@ -1,0 +1,431 @@
+{
+  "independent_ray_lps": 888,
+  "interior_cases": 31,
+  "radius_max_abs_error": 1.3877787807814457e-16,
+  "raw_source_sha256": "ae0e12796c24a7a646bb2a694de00843a783b5a4b7e401e92c93b05a7e37b602",
+  "comparison_geometry": 828,
+  "comparison_prospective": 2296,
+  "max_numeric_disagreement": 3.731415176844166e-11,
+  "results": {
+    "mandate": {
+      "CSI300/early": {
+        "geometry": {
+          "0.0": {
+            "cases": 24,
+            "stacked": 0,
+            "interior": 0,
+            "both_windows_feasible": 0,
+            "one_sided_cases": 0
+          },
+          "0.5": {
+            "cases": 24,
+            "stacked": 3,
+            "interior": 3,
+            "both_windows_feasible": 1,
+            "one_sided_cases": 0
+          },
+          "2.0": {
+            "cases": 24,
+            "stacked": 4,
+            "interior": 4,
+            "both_windows_feasible": 1,
+            "one_sided_cases": 0
+          }
+        },
+        "prospective": {
+          "equal": {
+            "coverage": 72,
+            "paired": 19,
+            "later_abs_beta_med": 0.02240756002003419
+          },
+          "raw": {
+            "coverage": 72,
+            "paired": 19,
+            "later_abs_beta_med": 0.027151431772127643
+          },
+          "exact": {
+            "coverage": 20,
+            "paired": 19,
+            "later_abs_beta_med": 0.012560706753421913
+          },
+          "band": {
+            "coverage": 47,
+            "paired": 19,
+            "later_abs_beta_med": 0.017150882896997288
+          },
+          "soft": {
+            "coverage": 72,
+            "paired": 19,
+            "later_abs_beta_med": 0.027151431772127643
+          }
+        }
+      },
+      "CSI300/late": {
+        "geometry": {
+          "0.0": {
+            "cases": 21,
+            "stacked": 0,
+            "interior": 0,
+            "both_windows_feasible": 0,
+            "one_sided_cases": 0
+          },
+          "0.5": {
+            "cases": 21,
+            "stacked": 4,
+            "interior": 4,
+            "both_windows_feasible": 0,
+            "one_sided_cases": 0
+          },
+          "2.0": {
+            "cases": 21,
+            "stacked": 4,
+            "interior": 4,
+            "both_windows_feasible": 0,
+            "one_sided_cases": 0
+          }
+        },
+        "prospective": {
+          "equal": {
+            "coverage": 63,
+            "paired": 19,
+            "later_abs_beta_med": 0.015469030024493957
+          },
+          "raw": {
+            "coverage": 63,
+            "paired": 19,
+            "later_abs_beta_med": 0.01199165239708977
+          },
+          "exact": {
+            "coverage": 21,
+            "paired": 19,
+            "later_abs_beta_med": 0.011574853992079026
+          },
+          "band": {
+            "coverage": 28,
+            "paired": 19,
+            "later_abs_beta_med": 0.00963920453184608
+          },
+          "soft": {
+            "coverage": 63,
+            "paired": 19,
+            "later_abs_beta_med": 0.01199165239708977
+          }
+        }
+      },
+      "CSI500/early": {
+        "geometry": {
+          "0.0": {
+            "cases": 24,
+            "stacked": 0,
+            "interior": 0,
+            "both_windows_feasible": 0,
+            "one_sided_cases": 0
+          },
+          "0.5": {
+            "cases": 24,
+            "stacked": 3,
+            "interior": 3,
+            "both_windows_feasible": 1,
+            "one_sided_cases": 0
+          },
+          "2.0": {
+            "cases": 24,
+            "stacked": 5,
+            "interior": 5,
+            "both_windows_feasible": 1,
+            "one_sided_cases": 0
+          }
+        },
+        "prospective": {
+          "equal": {
+            "coverage": 72,
+            "paired": 15,
+            "later_abs_beta_med": 0.023008277549697254
+          },
+          "raw": {
+            "coverage": 72,
+            "paired": 15,
+            "later_abs_beta_med": 0.016504579038740363
+          },
+          "exact": {
+            "coverage": 18,
+            "paired": 15,
+            "later_abs_beta_med": 0.022743859793253995
+          },
+          "band": {
+            "coverage": 36,
+            "paired": 15,
+            "later_abs_beta_med": 0.020160097619411066
+          },
+          "soft": {
+            "coverage": 72,
+            "paired": 15,
+            "later_abs_beta_med": 0.021741906093870278
+          }
+        }
+      },
+      "CSI500/late": {
+        "geometry": {
+          "0.0": {
+            "cases": 21,
+            "stacked": 0,
+            "interior": 0,
+            "both_windows_feasible": 0,
+            "one_sided_cases": 0
+          },
+          "0.5": {
+            "cases": 21,
+            "stacked": 5,
+            "interior": 5,
+            "both_windows_feasible": 0,
+            "one_sided_cases": 0
+          },
+          "2.0": {
+            "cases": 21,
+            "stacked": 5,
+            "interior": 5,
+            "both_windows_feasible": 0,
+            "one_sided_cases": 0
+          }
+        },
+        "prospective": {
+          "equal": {
+            "coverage": 63,
+            "paired": 16,
+            "later_abs_beta_med": 0.013800652505358502
+          },
+          "raw": {
+            "coverage": 63,
+            "paired": 16,
+            "later_abs_beta_med": 0.016050828625931934
+          },
+          "exact": {
+            "coverage": 16,
+            "paired": 16,
+            "later_abs_beta_med": 0.010646233648831882
+          },
+          "band": {
+            "coverage": 38,
+            "paired": 16,
+            "later_abs_beta_med": 0.010931549538166607
+          },
+          "soft": {
+            "coverage": 63,
+            "paired": 16,
+            "later_abs_beta_med": 0.009757021146461597
+          }
+        }
+      }
+    },
+    "common": {
+      "CSI300/early": {
+        "geometry": {
+          "0.0": {
+            "cases": 24,
+            "stacked": 0,
+            "interior": 0,
+            "both_windows_feasible": 0,
+            "one_sided_cases": 0
+          },
+          "0.5": {
+            "cases": 24,
+            "stacked": 3,
+            "interior": 3,
+            "both_windows_feasible": 1,
+            "one_sided_cases": 0
+          },
+          "2.0": {
+            "cases": 24,
+            "stacked": 3,
+            "interior": 3,
+            "both_windows_feasible": 1,
+            "one_sided_cases": 0
+          }
+        },
+        "prospective": {
+          "equal": {
+            "coverage": 72,
+            "paired": 19,
+            "later_abs_beta_med": 0.020398969971977432
+          },
+          "raw": {
+            "coverage": 72,
+            "paired": 19,
+            "later_abs_beta_med": 0.02460859015616723
+          },
+          "exact": {
+            "coverage": 22,
+            "paired": 19,
+            "later_abs_beta_med": 0.017747991803118035
+          },
+          "band": {
+            "coverage": 38,
+            "paired": 19,
+            "later_abs_beta_med": 0.01904635741094074
+          },
+          "soft": {
+            "coverage": 72,
+            "paired": 19,
+            "later_abs_beta_med": 0.019675068589137146
+          }
+        }
+      },
+      "CSI300/late": {
+        "geometry": {
+          "0.0": {
+            "cases": 21,
+            "stacked": 0,
+            "interior": 0,
+            "both_windows_feasible": 0,
+            "one_sided_cases": 0
+          },
+          "0.5": {
+            "cases": 21,
+            "stacked": 4,
+            "interior": 4,
+            "both_windows_feasible": 0,
+            "one_sided_cases": 0
+          },
+          "2.0": {
+            "cases": 21,
+            "stacked": 4,
+            "interior": 4,
+            "both_windows_feasible": 0,
+            "one_sided_cases": 0
+          }
+        },
+        "prospective": {
+          "equal": {
+            "coverage": 63,
+            "paired": 18,
+            "later_abs_beta_med": 0.014199504293446241
+          },
+          "raw": {
+            "coverage": 63,
+            "paired": 18,
+            "later_abs_beta_med": 0.011919029215903876
+          },
+          "exact": {
+            "coverage": 19,
+            "paired": 18,
+            "later_abs_beta_med": 0.015585633551046307
+          },
+          "band": {
+            "coverage": 34,
+            "paired": 18,
+            "later_abs_beta_med": 0.018811007202466423
+          },
+          "soft": {
+            "coverage": 63,
+            "paired": 18,
+            "later_abs_beta_med": 0.014260545887241738
+          }
+        }
+      },
+      "CSI500/early": {
+        "geometry": {
+          "0.0": {
+            "cases": 24,
+            "stacked": 0,
+            "interior": 0,
+            "both_windows_feasible": 0,
+            "one_sided_cases": 0
+          },
+          "0.5": {
+            "cases": 24,
+            "stacked": 3,
+            "interior": 3,
+            "both_windows_feasible": 1,
+            "one_sided_cases": 0
+          },
+          "2.0": {
+            "cases": 24,
+            "stacked": 5,
+            "interior": 5,
+            "both_windows_feasible": 1,
+            "one_sided_cases": 1
+          }
+        },
+        "prospective": {
+          "equal": {
+            "coverage": 72,
+            "paired": 15,
+            "later_abs_beta_med": 0.020061342731697573
+          },
+          "raw": {
+            "coverage": 72,
+            "paired": 15,
+            "later_abs_beta_med": 0.026127073703233195
+          },
+          "exact": {
+            "coverage": 17,
+            "paired": 15,
+            "later_abs_beta_med": 0.020308860018316555
+          },
+          "band": {
+            "coverage": 34,
+            "paired": 15,
+            "later_abs_beta_med": 0.01818160038841532
+          },
+          "soft": {
+            "coverage": 72,
+            "paired": 15,
+            "later_abs_beta_med": 0.0265149345320268
+          }
+        }
+      },
+      "CSI500/late": {
+        "geometry": {
+          "0.0": {
+            "cases": 21,
+            "stacked": 0,
+            "interior": 0,
+            "both_windows_feasible": 0,
+            "one_sided_cases": 0
+          },
+          "0.5": {
+            "cases": 21,
+            "stacked": 5,
+            "interior": 5,
+            "both_windows_feasible": 0,
+            "one_sided_cases": 0
+          },
+          "2.0": {
+            "cases": 21,
+            "stacked": 5,
+            "interior": 5,
+            "both_windows_feasible": 0,
+            "one_sided_cases": 0
+          }
+        },
+        "prospective": {
+          "equal": {
+            "coverage": 63,
+            "paired": 14,
+            "later_abs_beta_med": 0.018417359387746246
+          },
+          "raw": {
+            "coverage": 63,
+            "paired": 14,
+            "later_abs_beta_med": 0.022959857339156065
+          },
+          "exact": {
+            "coverage": 15,
+            "paired": 14,
+            "later_abs_beta_med": 0.018185881043244256
+          },
+          "band": {
+            "coverage": 36,
+            "paired": 14,
+            "later_abs_beta_med": 0.013047509154278991
+          },
+          "soft": {
+            "coverage": 63,
+            "paired": 14,
+            "later_abs_beta_med": 0.014389165957972017
+          }
+        }
+      }
+    }
+  }
+}

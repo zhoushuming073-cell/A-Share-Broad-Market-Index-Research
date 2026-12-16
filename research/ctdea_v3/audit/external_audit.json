@@ -1,0 +1,59 @@
+{
+  "observation_counts": {
+    "reference_2020_23": 1006,
+    "check_2024_25": 502,
+    "full_descriptive": 1508
+  },
+  "unmatched_sessions": {
+    "SP500": [],
+    "DJIA": [],
+    "NASDAQCOM": []
+  },
+  "primary": [
+    {
+      "sample": "reference_2020_23",
+      "metric": "psi",
+      "delta": 0.008448559365592079,
+      "lo": -0.022169421111957965,
+      "hi": 0.03906653984314212
+    },
+    {
+      "sample": "reference_2020_23",
+      "metric": "q",
+      "delta": 0.007505054570925429,
+      "lo": -0.023112925906624615,
+      "hi": 0.03812303504847547
+    },
+    {
+      "sample": "check_2024_25",
+      "metric": "psi",
+      "delta": 0.011304492995128812,
+      "lo": -0.06131195725621186,
+      "hi": 0.08392094324646948
+    },
+    {
+      "sample": "check_2024_25",
+      "metric": "q",
+      "delta": 0.02132261107348543,
+      "lo": -0.05129383917785524,
+      "hi": 0.0939390613248261
+    },
+    {
+      "sample": "full_descriptive",
+      "metric": "psi",
+      "delta": 0.008731263138842094,
+      "lo": -0.018758979818141452,
+      "hi": 0.03622150609582564
+    },
+    {
+      "sample": "full_descriptive",
+      "metric": "q",
+      "delta": 0.007475115399248056,
+      "lo": -0.02001512755773549,
+      "hi": 0.0349653583562316
+    }
+  ],
+  "necessary_error_violations": 10,
+  "checked_output_rows": 48,
+  "max_magnitude_error": 4.052730373516056e-13
+}
