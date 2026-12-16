@@ -4,12 +4,11 @@
 
 ## 独立复现
 
-从 V3 目录运行；输入文件放在仓库外，路径示例中的 CACHE 请替换。下面不调用研究组的求解实现，不会发布来源行情。
+从 V3 目录运行；输入文件放在仓库外，路径示例中的 CACHE 请替换。下面不调用研究组的求解实现，不会发布来源行情。原始未修正的污染检验不默认从公开项目重放：其汇总对照在隔离缓存生成，不随仓库发布；如需重放，先用 `dea/assemble.py`（不加 `--unit-normalized`）生成私有输入，再用 `dea/study.py` 保存四份 `{group}_{anchor}_raw_contamination_aggregate.json` 至临时目录，最后将该目录传给 `audit/fund_compare.py --kind raw_contamination --results`。
 
 ```sh
 OPENBLAS_NUM_THREADS=1 python -B audit/external.py --input CACHE/indices_price.csv --results trend/results
 OPENBLAS_NUM_THREADS=1 python -B audit/fund_compare.py --input CACHE/funds_price.csv --results dea --kind unit_normalized
-OPENBLAS_NUM_THREADS=1 python -B audit/fund_compare.py --input CACHE/funds_price.csv --results dea --kind raw_contamination
 ```
 
 - 从提供者实际响应与原始指数档案逐项核对了 **9,704 个 A 股基金与基准收盘值**，从 FRED 响应逐项核对 **4,524 个美国指数收盘值**；核验使用日期和原始字段，不把 SHA 相同当作两家独立报价交叉验证。
