@@ -1,0 +1,129 @@
+{
+  "margins_bp_and_minimum_switching": [
+    {
+      "code": "510300",
+      "mandate": "300",
+      "fixed": 6.0,
+      "primary": 6.0,
+      "free": 6.0,
+      "group_only": 6.0,
+      "band_10pct": 39.0,
+      "raw_unmatched": 39.0,
+      "residual_unmatched": 39.0,
+      "residual_exact": 6.0,
+      "Bmin_0bp": 0.0,
+      "Bmin_2bp": 0.0,
+      "robust_positive_if_nearest_bp": true
+    },
+    {
+      "code": "510310",
+      "mandate": "300",
+      "fixed": -37.0,
+      "primary": -37.0,
+      "free": -37.0,
+      "group_only": -37.0,
+      "band_10pct": -37.0,
+      "raw_unmatched": -37.0,
+      "residual_unmatched": -36.99999999999999,
+      "residual_exact": -37.0,
+      "Bmin_0bp": null,
+      "Bmin_2bp": null,
+      "robust_positive_if_nearest_bp": false
+    },
+    {
+      "code": "510330",
+      "mandate": "300",
+      "fixed": 6.0,
+      "primary": 6.0,
+      "free": 6.0,
+      "group_only": 6.0,
+      "band_10pct": 37.0,
+      "raw_unmatched": 37.0,
+      "residual_unmatched": 37.0,
+      "residual_exact": 6.0,
+      "Bmin_0bp": 0.0,
+      "Bmin_2bp": 0.0,
+      "robust_positive_if_nearest_bp": true
+    },
+    {
+      "code": "510500",
+      "mandate": "500",
+      "fixed": 9.399999999999999,
+      "primary": 12.999999999999998,
+      "free": 16.0,
+      "group_only": 12.999999999999998,
+      "band_10pct": 12.999999999999998,
+      "raw_unmatched": 13.000000000000005,
+      "residual_unmatched": 12.999999999999995,
+      "residual_exact": 12.999999999999998,
+      "Bmin_0bp": 0.0,
+      "Bmin_2bp": 0.0,
+      "robust_positive_if_nearest_bp": true
+    },
+    {
+      "code": "510510",
+      "mandate": "500",
+      "fixed": -34.241379310344826,
+      "primary": -33.0,
+      "free": -33.0,
+      "group_only": -33.0,
+      "band_10pct": -19.0,
+      "raw_unmatched": -19.0,
+      "residual_unmatched": -19.0,
+      "residual_exact": -33.0,
+      "Bmin_0bp": null,
+      "Bmin_2bp": null,
+      "robust_positive_if_nearest_bp": false
+    },
+    {
+      "code": "512500",
+      "mandate": "500",
+      "fixed": -9.0,
+      "primary": -9.0,
+      "free": -9.0,
+      "group_only": -9.0,
+      "band_10pct": -9.0,
+      "raw_unmatched": -9.000000000000016,
+      "residual_unmatched": -8.999999999999998,
+      "residual_exact": -9.0,
+      "Bmin_0bp": null,
+      "Bmin_2bp": null,
+      "robust_positive_if_nearest_bp": false
+    }
+  ],
+  "anchors": [
+    {
+      "year": 2023,
+      "lag_first": "2021-12-20",
+      "lag_last": "2022-12-30",
+      "lag_n": 252,
+      "year_n": 242,
+      "beta300": 0.9632383596368587,
+      "beta500": 1.0367616403631412,
+      "factor_bp": -936.5929012600016
+    },
+    {
+      "year": 2024,
+      "lag_first": "2022-12-19",
+      "lag_last": "2023-12-29",
+      "lag_n": 252,
+      "year_n": 242,
+      "beta300": 1.0090628627183629,
+      "beta500": 0.9909371372816365,
+      "factor_bp": 1023.1921755942675
+    },
+    {
+      "year": 2025,
+      "lag_first": "2023-12-18",
+      "lag_last": "2024-12-31",
+      "lag_n": 252,
+      "year_n": 243,
+      "beta300": 0.8410005736551268,
+      "beta500": 1.1589994263448735,
+      "factor_bp": 2397.3770397784187
+    }
+  ],
+  "feasible_lp_count": 54,
+  "maximum_duality_gap": 1.2434497875801753e-14,
+  "maximum_primal_violation": 7.105427357601002e-15
+}
