@@ -1,0 +1,18 @@
+spec_id,estimate,effect_unit,se,ci_low,ci_high,p_value,n_obs,n_entities,primary,result_status,run_at,code_version,data_version,notes
+psi_63,0.007367143466,share change,0.02164479201,-0.03990622651,0.05464051345,,1511,9,yes,indeterminate,2026-12-16,f54cb6f67991735299deabd74267d622853b132d,fc4e7da9a46458eb9803560357e80d8bfbcf8791,bands.csv; Monte Carlo limits apply
+q_63,0.02986803249,share change,0.02230140264,-0.01740533749,0.07714140247,,1511,9,yes,indeterminate,2026-12-16,f54cb6f67991735299deabd74267d622853b132d,fc4e7da9a46458eb9803560357e80d8bfbcf8791,bands.csv; Monte Carlo limits apply
+psi_42,0.007367143466,share change,0.0221212553,-0.04008707517,0.0548213621,,1511,9,no,indeterminate,2026-12-16,f54cb6f67991735299deabd74267d622853b132d,fc4e7da9a46458eb9803560357e80d8bfbcf8791,bands.csv; Monte Carlo limits apply
+q_42,0.02986803249,share change,0.02211244217,-0.01758618614,0.07732225113,,1511,9,no,indeterminate,2026-12-16,f54cb6f67991735299deabd74267d622853b132d,fc4e7da9a46458eb9803560357e80d8bfbcf8791,bands.csv; Monte Carlo limits apply
+psi_126,0.007367143466,share change,0.02041190225,-0.03797683751,0.05271112444,,1511,9,no,indeterminate,2026-12-16,f54cb6f67991735299deabd74267d622853b132d,fc4e7da9a46458eb9803560357e80d8bfbcf8791,bands.csv; Monte Carlo limits apply
+q_126,0.02986803249,share change,0.02303556225,-0.01547594848,0.07521201347,,1511,9,no,indeterminate,2026-12-16,f54cb6f67991735299deabd74267d622853b132d,fc4e7da9a46458eb9803560357e80d8bfbcf8791,bands.csv; Monte Carlo limits apply
+paired,see paired.csv,paired deltas,,,,,,,no,descriptive,2026-12-16,f54cb6f67991735299deabd74267d622853b132d,fc4e7da9a46458eb9803560357e80d8bfbcf8791,10 rows retained
+scales,see scales.csv,"variance shares, absolute dispersion",,,,,,,no,descriptive,2026-12-16,f54cb6f67991735299deabd74267d622853b132d,fc4e7da9a46458eb9803560357e80d8bfbcf8791,30 rows retained
+loadings,see loadings.csv,unit-norm leading direction,,,,,,,no,descriptive,2026-12-16,f54cb6f67991735299deabd74267d622853b132d,fc4e7da9a46458eb9803560357e80d8bfbcf8791,222 rows retained
+signed_flat_top,see signed_flat_top.csv,signed eigenvalues,,,,,,,no,descriptive,2026-12-16,f54cb6f67991735299deabd74267d622853b132d,fc4e7da9a46458eb9803560357e80d8bfbcf8791,25 rows retained
+trace,see trace.csv,sequential rank,,,,,,,no,descriptive,2026-12-16,f54cb6f67991735299deabd74267d622853b132d,fc4e7da9a46458eb9803560357e80d8bfbcf8791,333 rows retained
+spreads,see spreads.csv,ADF and KPSS,,,,,,,no,descriptive,2026-12-16,f54cb6f67991735299deabd74267d622853b132d,fc4e7da9a46458eb9803560357e80d8bfbcf8791,64 rows retained
+drop_one,see drop_one.csv,paired deltas,,,,,,,no,descriptive,2026-12-16,f54cb6f67991735299deabd74267d622853b132d,fc4e7da9a46458eb9803560357e80d8bfbcf8791,9 rows retained
+sign_reference,see sign_reference.csv,sign-flip quantiles,,,,,,,no,descriptive,2026-12-16,f54cb6f67991735299deabd74267d622853b132d,fc4e7da9a46458eb9803560357e80d8bfbcf8791,2 rows retained
+identification,see identification.csv,normalized necessary error floors,,,,,,,no,descriptive,2026-12-16,f54cb6f67991735299deabd74267d622853b132d,fc4e7da9a46458eb9803560357e80d8bfbcf8791,15 rows retained
+q_attribution,see q_attribution.csv,exact contribution,,,,,,,no,descriptive,2026-12-16,f54cb6f67991735299deabd74267d622853b132d,fc4e7da9a46458eb9803560357e80d8bfbcf8791,21 rows retained
+simulation,see simulation.csv,"joint coverage, directional hits",,,,,,,no,descriptive,2026-12-16,f54cb6f67991735299deabd74267d622853b132d,synthetic,9 rows retained

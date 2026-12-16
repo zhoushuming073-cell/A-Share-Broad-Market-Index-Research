@@ -1,0 +1,7 @@
+claim_id,manuscript_claim,claim_level,evidence_type,evidence_pointer,verified,alternative_explanation_status,allowed_wording,notes
+M1,Paired monthly compression unsupported,D,computed,bands.csv; paired.csv; sign_reference.csv,yes,temporal dependence and power,indeterminate,pilot only
+M2,Annual concentration has very few disjoint windows,D,computed,scales.csv; ../../audit/crosscheck.json,yes,phase sensitivity,descriptive only,pilot only
+M3,No unique permanent rank warranted,D,computed,trace.csv; spreads.csv; signed_flat_top.csv,yes,model dependence,not a rank estimate,pilot only
+M4,Point moments fail restricted AR mixture,D,computed,identification.csv; ../THEORY.md,yes,sampling noise unresolved,sample infeasibility only,pilot only
+M5,Paired compression not diagnostic of unique rank,D,computed,simulation.csv; ../THEORY.md,yes,conditional model,"counterexample, not prevalence",pilot only
+M6,Endpoint and lag contributions add up,D,computed,q_attribution.csv,yes,not causal,arithmetic identity,pilot only
