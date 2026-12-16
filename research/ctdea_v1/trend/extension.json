@@ -1,0 +1,8 @@
+{
+  "freeze_date_utc": "2026-12-16",
+  "purpose": "Secondary mathematical and diagnostic extension specified after main design and before new outcomes, not an independent hypothesis family. No post-hoc lag/persistence tuning.",
+  "mechanism": "Decompose the change in Q exactly into cross-time excess and endpoint reweighting by summing centered lag-pair covariances across the 21 offsets. Distinguish orthogonal energy from growth in common denominator.",
+  "identification": "For RW + independent nonnegative scalar AR(1) mixture persistence in [0,R], A=Cov(Δu), g(rho)=(1+...+rho^(h-1))/h, C1=B+integral A, Ch=B+integral g A. Show sharp two-covariance PSD interval, minimum rank and equal-direction feasibility, not a novel or model-free test. Use h=21 on paired endpoints; R=.7,.95,.995. Retain violations rather than projecting empirical estimates. Also give deterministic perturbation radii for infeasibility, not confidence bounds.",
+  "stress": "RNG from main protocol. Nine-dimensional n=1531 simulated returns, 300 paths per DGP, 399 inner resamples, blocks 63, nominal family 0.95. Independent iid, shared constituents, nearly collinear random walks, one equal/one unequal trend plus stationary deviations, weak permanent contamination, near-unit deviation, loading break, clustered scales. No claim that simulations span real markets. Record effect error, empirical joint coverage, frequency of both upper bounds negative; use known finite-h population paired targets when stationary. Multiplicity: diagnostics only.",
+  "constraints": "No untreated holdout; no single trend conclusion, even if data fit. Preserve all failures."
+}
