@@ -1,0 +1,10 @@
+# V2 design lock: analytical and numerical falsification only
+
+- Target: deterministic recovery of the hypothetical post-decomposition directional VRS margin (unmatched in the latent gain panel), and separate noisy identification of the exact-match margin. No claims about investing, fund skill, or frequency of any factor scenario.
+- Hypotheses to challenge: rectangular robust comparison can materially overstate pessimism relative to post-decomposition path score; tighter benchmark budgets do not uniformly improve identification; no uniform small-error consistency for exact matching at rank collapse.
+- Report all deterministic lattice checks for T=2 to 6, a=1, R in {0,.2,.55,.9,1.2}, B in {0,(T-1)/4,(T-1)/2,T-1}. Check all balanced shock vertices at the endpoint budgets; check both ends of enumeration elsewhere. Separate independent LP used for the optimistic joint shock and fixed solution. Formula-driven examples/specifications are deliberately constructed witnesses, not estimated distributions.
+- Arbitrary h feasibility replay using seed 72311 (120 panels); 30 interior coupled shocks with seed 295; finite graph extension vs explicit feasibility/optimization LP on 60 graphs with seed 173. Check status and tolerance at every step; no hypothesis tests or parameter tuning on observed fund returns.
+- Data: synthetic algebraic panels only; source code/documents/checks require no external data. V1 ETF scores retain their original protocol and are not treated as validation of V2; Y/G exposures and coherent shock sets would require independent future identification.
+- Before execution, freeze these combinations in source. Proofs and illustrative numeric examples were designed together; this lock is not preregistration of independent evidence.
+
+Post-design analytical addendum, before running the added checks: include the sharp conditioned loading bound. For the attaining corner designs use T=1–4, a=2, r in {.05,.5,2}, B in {0,(T-1)/2,T-1} after deduplication, and epsilon/r in {0,.1,1,3}; independently check each target value by LP. No changes to the locked zero-sum checks.

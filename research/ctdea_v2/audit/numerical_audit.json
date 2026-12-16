@@ -1,0 +1,15 @@
+{
+  "exact_rational_grid_witnesses": 24,
+  "rational_witness_max_score_deviation": 6.439293542825908e-14,
+  "strict_irregular_R70_zero_error_lower": 3.861260474459162e-32,
+  "strict_irregular_R70_rational_floor": "38612604744591615458175936457/10^60",
+  "matrix_candidate_checks": 1680,
+  "matrix_infeasible_candidates": 838,
+  "direct_Gaussian_covariance_max_error": 1.6431300764452317e-14,
+  "strict_Chebyshev_finite_law_witness_checks": 15,
+  "finite_law_covariance_max_difference": 3.3306690738754696e-16,
+  "one_extra_horizon_checks": 27,
+  "dynamic_LP_checks": 360,
+  "strict_static_recourse_cases": 60,
+  "dynamic_endpoint_max_error": 8.951173136040325e-16
+}
