@@ -1,0 +1,125 @@
+{
+  "funds": {
+    "inputs": [
+      {
+        "archived_code": "000300",
+        "source_path": "data/raw_index/eastmoney_index_000300_2015-01-01_2026-11-17_20261117T235504.csv",
+        "source_sha256": "515374c6ceae12b3af1077fdae2c5cbb792a5e32ee5c4a8f9a9838445d32f5c6",
+        "rows": 1213,
+        "first": "2020-12-31",
+        "last": "2025-12-31"
+      },
+      {
+        "archived_code": "000905",
+        "source_path": "data/raw_index/sina_index_000905_2015-01-01_2026-11-17_20261122T192056.csv",
+        "source_sha256": "224af13dd5b213381500f455daa84b103330eb853daac36ad5c4202dedcb08a4",
+        "rows": 1213,
+        "first": "2020-12-31",
+        "last": "2025-12-31"
+      },
+      {
+        "code": "510300",
+        "name": "沪深300ETF华泰柏瑞",
+        "rows": 1213,
+        "first": "2020-12-31",
+        "last": "2025-12-31",
+        "vendor": "Eastmoney public price lookup, fqt=0",
+        "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.510300&klt=101&fqt=0&beg=20201231&end=20251231&lmt=2000&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53",
+        "source_sha256": "44890efc8c7be83b8cc899fa210bedf3f77b2593ebee8699a8f09d5f7c9f1012"
+      },
+      {
+        "code": "510310",
+        "name": "沪深300ETF易方达",
+        "rows": 1213,
+        "first": "2020-12-31",
+        "last": "2025-12-31",
+        "vendor": "Eastmoney public price lookup, fqt=0",
+        "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.510310&klt=101&fqt=0&beg=20201231&end=20251231&lmt=2000&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53",
+        "source_sha256": "768b664068a4c3fec13295f7e2d38bf8dd7d486f389f69ae0e349b0de6336935"
+      },
+      {
+        "code": "510330",
+        "name": "沪深300ETF华夏",
+        "rows": 1213,
+        "first": "2020-12-31",
+        "last": "2025-12-31",
+        "vendor": "Eastmoney public price lookup, fqt=0",
+        "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.510330&klt=101&fqt=0&beg=20201231&end=20251231&lmt=2000&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53",
+        "source_sha256": "629c465288895821c7b7f5cd0239c1ac8ca7e398aaaf381f48b23f4079ca48a2"
+      },
+      {
+        "code": "510500",
+        "name": "中证500ETF南方",
+        "rows": 1213,
+        "first": "2020-12-31",
+        "last": "2025-12-31",
+        "vendor": "Eastmoney public price lookup, fqt=0",
+        "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.510500&klt=101&fqt=0&beg=20201231&end=20251231&lmt=2000&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53",
+        "source_sha256": "4a0aafdde5ab0b865a419a04a6fd86093e5b58288cd5c242d5362c083a7a98a6"
+      },
+      {
+        "code": "510510",
+        "name": "中证500ETF广发",
+        "rows": 1213,
+        "first": "2020-12-31",
+        "last": "2025-12-31",
+        "vendor": "Eastmoney public price lookup, fqt=0",
+        "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.510510&klt=101&fqt=0&beg=20201231&end=20251231&lmt=2000&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53",
+        "source_sha256": "c91381e6517ca8cdcd64e77d5d221da0430670e0dd0962544f3c555a3e5190c1"
+      },
+      {
+        "code": "512500",
+        "name": "中证500ETF华夏",
+        "rows": 1213,
+        "first": "2020-12-31",
+        "last": "2025-12-31",
+        "vendor": "Eastmoney public price lookup, fqt=0",
+        "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.512500&klt=101&fqt=0&beg=20201231&end=20251231&lmt=2000&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53",
+        "source_sha256": "43e95c3ae5450763335690428a2d49edcfa158af085de1ac51282f2b163efe83"
+      }
+    ],
+    "selected_canonical_sha256": "ae0e12796c24a7a646bb2a694de00843a783b5a4b7e401e92c93b05a7e37b602",
+    "common_rows": 1213,
+    "first": "2020-12-31",
+    "last": "2025-12-31",
+    "unmatched_dates": {
+      "csi300": [],
+      "csi500": [],
+      "510300": [],
+      "510310": [],
+      "510330": [],
+      "510500": [],
+      "510510": [],
+      "512500": []
+    },
+    "missing_by_source": {
+      "csi300": [],
+      "csi500": [],
+      "510300": [],
+      "510310": [],
+      "510330": [],
+      "510500": [],
+      "510510": [],
+      "512500": []
+    }
+  },
+  "indices": {
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500,DJIA,NASDAQCOM&cosd=2020-01-02&coed=2025-12-31",
+    "vendor": "FRED open viewing; series redistribution not granted",
+    "source_sha256": "62a46b0899bd1095b0f1dc90c08bc2c6bdf003847a58a88c148911c44401c3d7",
+    "selected_canonical_sha256": "f2503626d285727ad43f9305cb7076187439d26f34abaaa34b5502e99d0c4447",
+    "common_rows": 1508,
+    "first": "2020-01-02",
+    "last": "2025-12-31",
+    "provider_rows": {
+      "SP500": 1508,
+      "DJIA": 1508,
+      "NASDAQCOM": 1508
+    },
+    "unmatched_dates": {
+      "SP500": [],
+      "DJIA": [],
+      "NASDAQCOM": []
+    }
+  }
+}
